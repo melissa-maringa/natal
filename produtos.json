@@ -64,6 +64,15 @@
   },
   {
     "category": "bebe",
+    "title": "Mini Melissa Acqua Bag + Stitch (rosa)",
+    "priceOriginal": 149.9,
+    "pricePromo": 89.9,
+    "sizes": "UN",
+    "reference": "34515",
+    "imageFile": "34515-rosa"
+  },
+  {
+    "category": "bebe",
     "title": "Mini Melissa Discover Bag + Paw Patr (rosa/amarelo)",
     "priceOriginal": 139.9,
     "pricePromo": 83.9,
@@ -364,7 +373,7 @@
     "title": "Melissa Sun Flip Flop Flatform Ad (preto)",
     "priceOriginal": 159.9,
     "pricePromo": 79.9,
-    "sizes": "35, 36",
+    "sizes": "35",
     "reference": "37912",
     "imageFile": "37912-preto"
   },
@@ -385,15 +394,6 @@
     "sizes": "33/34",
     "reference": "31754",
     "imageFile": "31754-branco-coco-ff-op"
-  },
-  {
-    "category": "adulto",
-    "title": "Melissa Beach Slide Ad (s:preto Fosco)",
-    "priceOriginal": 149.9,
-    "pricePromo": 59.9,
-    "sizes": "42",
-    "reference": "31754",
-    "imageFile": "31754-s-preto-fosco"
   },
   {
     "category": "adulto",
@@ -475,15 +475,6 @@
     "sizes": "35, 36",
     "reference": "36259",
     "imageFile": "36259-verde-cristal"
-  },
-  {
-    "category": "adulto",
-    "title": "Melissa Cozy Slide + Disney Ad (preto/multicor)",
-    "priceOriginal": 249.9,
-    "pricePromo": 99.9,
-    "sizes": "37",
-    "reference": "37919",
-    "imageFile": "37919-preto-multicor"
   },
   {
     "category": "adulto",
@@ -1237,7 +1228,7 @@
     "title": "Mini Melissa Sun Downtown Platform I (lilas)",
     "priceOriginal": 149.9,
     "pricePromo": 74.9,
-    "sizes": "26/27, 28",
+    "sizes": "26/27, 28, 32",
     "reference": "38064",
     "imageFile": "38064-lilas"
   },
@@ -1675,15 +1666,6 @@
   },
   {
     "category": "bebe",
-    "title": "Mini Melissa Aranha 79 Ii Inf (rosa)",
-    "priceOriginal": 169.9,
-    "pricePromo": 101.9,
-    "sizes": "29",
-    "reference": "38039",
-    "imageFile": "38039-rosa"
-  },
-  {
-    "category": "bebe",
     "title": "Mini Melissa City Sandal Bb (rosa)",
     "priceOriginal": 149.9,
     "pricePromo": 89.9,
@@ -1777,7 +1759,7 @@
     "title": "Mini Melissa Flox Bb (azul Perolado/lilas)",
     "priceOriginal": 149.9,
     "pricePromo": 74.9,
-    "sizes": "17/18, 20/21, 22, 25",
+    "sizes": "17/18, 20/21, 22",
     "reference": "31675",
     "imageFile": "31675-azul-perolado-lilas"
   },
@@ -1993,7 +1975,7 @@
     "title": "Mini Melissa Jump Bb (azul/bege/laranja)",
     "priceOriginal": 149.9,
     "pricePromo": 74.9,
-    "sizes": "19, 23/24, 26/27",
+    "sizes": "19, 20/21, 26/27",
     "reference": "32834",
     "imageFile": "32834-azul-bege-laranja"
   },
@@ -2137,7 +2119,7 @@
     "title": "Mini Melissa Mix + Disney Bb (rosa/azul)",
     "priceOriginal": 179.9,
     "pricePromo": 89.9,
-    "sizes": "17/18, 19, 20/21, 22, 23/24, 25",
+    "sizes": "17/18, 19, 20/21, 22, 23/24",
     "reference": "37885",
     "imageFile": "37885-rosa-azul"
   },
@@ -2272,7 +2254,7 @@
     "title": "Mini Melissa Solar + Disney Princess (azul Perolado)",
     "priceOriginal": 199.9,
     "pricePromo": 99.9,
-    "sizes": "29, 31, 32",
+    "sizes": "29, 31",
     "reference": "37917",
     "imageFile": "37917-azul-perolado"
   },
@@ -2308,7 +2290,7 @@
     "title": "Mini Melissa Solar + Moana Inf (rosa/bege)",
     "priceOriginal": 199.9,
     "pricePromo": 119.9,
-    "sizes": "29, 30, 32, 33",
+    "sizes": "28, 29, 30, 32, 33",
     "reference": "38110",
     "imageFile": "38110-rosa-bege"
   },
@@ -2338,15 +2320,6 @@
     "sizes": "17/18",
     "reference": "35955",
     "imageFile": "35955-rosa"
-  },
-  {
-    "category": "bebe",
-    "title": "Mini Melissa Sun Long Beach Bb (bege)",
-    "priceOriginal": 79.9,
-    "pricePromo": 39.9,
-    "sizes": "25",
-    "reference": "35762",
-    "imageFile": "35762-bege"
   },
   {
     "category": "bebe",
