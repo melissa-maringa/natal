@@ -220,7 +220,7 @@
     "title": "Melissa Fever Ad (preto/cobre)",
     "priceOriginal": 149.9,
     "pricePromo": 89.9,
-    "sizes": "33/34, 36, 38",
+    "sizes": "33/34, 38",
     "reference": "38079",
     "imageFile": "38079-preto-cobre"
   },
@@ -364,7 +364,7 @@
     "title": "Melissa Sun Flip Flop Flatform Ad (preto)",
     "priceOriginal": 159.9,
     "pricePromo": 79.9,
-    "sizes": "35",
+    "sizes": "35, 36",
     "reference": "37912",
     "imageFile": "37912-preto"
   },
@@ -724,7 +724,7 @@
     "title": "Mini Melissa Zig + Disney Bb (azul Claro)",
     "priceOriginal": 199.9,
     "pricePromo": 79.9,
-    "sizes": "17/18, 23/24",
+    "sizes": "17/18",
     "reference": "37346",
     "imageFile": "37346-azul-claro"
   },
@@ -883,15 +883,6 @@
   },
   {
     "category": "adulto",
-    "title": "Melissa Kick Off Sandal + Hello Kitt (bege)",
-    "priceOriginal": 379.9,
-    "pricePromo": 189.9,
-    "sizes": "38",
-    "reference": "37876",
-    "imageFile": "37876-bege"
-  },
-  {
-    "category": "adulto",
     "title": "Melissa Kick Off Sandal Ad (bege/preto)",
     "priceOriginal": 299.9,
     "pricePromo": 149.9,
@@ -931,7 +922,7 @@
     "title": "Melissa M Lover Thong Platform Ad (preto)",
     "priceOriginal": 249.9,
     "pricePromo": 149.9,
-    "sizes": "37, 39/40",
+    "sizes": "37",
     "reference": "37914",
     "imageFile": "37914-preto"
   },
@@ -949,7 +940,7 @@
     "title": "Melissa M Lover Thong Platform Ad (marrom/rosa)",
     "priceOriginal": 249.9,
     "pricePromo": 149.9,
-    "sizes": "37, 38",
+    "sizes": "37",
     "reference": "37914",
     "imageFile": "37914-marrom-rosa"
   },
@@ -1378,15 +1369,6 @@
   },
   {
     "category": "adulto",
-    "title": "Melissa Glide Ad (preto/tartaruga)",
-    "priceOriginal": 269.9,
-    "pricePromo": 107.9,
-    "sizes": "36",
-    "reference": "37867",
-    "imageFile": "37867-preto-tartaruga"
-  },
-  {
-    "category": "adulto",
     "title": "Melissa Glide Ad (bege)",
     "priceOriginal": 269.9,
     "pricePromo": 107.9,
@@ -1465,15 +1447,6 @@
     "sizes": "42",
     "reference": "32408",
     "imageFile": "32408-rosa-medio"
-  },
-  {
-    "category": "adulto",
-    "title": "Melissa Possession Ad (rosa Claro)",
-    "priceOriginal": 199.9,
-    "pricePromo": 99.9,
-    "sizes": "37",
-    "reference": "32408",
-    "imageFile": "32408-rosa-claro"
   },
   {
     "category": "adulto",
@@ -1639,12 +1612,12 @@
   },
   {
     "category": "bebe",
-    "title": "Mini Melissa Aranha 79 Ii Inf (bege Glitter)",
-    "priceOriginal": 169.9,
-    "pricePromo": 101.9,
-    "sizes": "29",
-    "reference": "38039",
-    "imageFile": "38039-bege-glitter"
+    "title": "Mini Melissa City Sandal Bb (preto)",
+    "priceOriginal": 149.9,
+    "pricePromo": 89.9,
+    "sizes": "25",
+    "reference": "38108",
+    "imageFile": "38108-preto"
   },
   {
     "category": "bebe",
@@ -2380,7 +2353,7 @@
     "title": "Mini Melissa Hip Ballerina Daisy Gar (rosa/preto)",
     "priceOriginal": 139.9,
     "pricePromo": 83.9,
-    "sizes": "20/21, 25, 28",
+    "sizes": "20/21, 28",
     "reference": "38115",
     "imageFile": "38115-rosa-preto"
   },
@@ -2416,7 +2389,7 @@
     "title": "Mini Melissa Hip Ballerina Star Bb (rosa Perolado)",
     "priceOriginal": 139.9,
     "pricePromo": 83.9,
-    "sizes": "17/18, 20/21",
+    "sizes": "20/21",
     "reference": "38055",
     "imageFile": "38055-rosa-perolado"
   },
@@ -2425,7 +2398,7 @@
     "title": "Mini Melissa Hip Heart Ballerina Bb (rosa Medio)",
     "priceOriginal": 139.9,
     "pricePromo": 69.9,
-    "sizes": "17/18, 20/21",
+    "sizes": "20/21",
     "reference": "37783",
     "imageFile": "37783-rosa-medio"
   },
@@ -2482,15 +2455,6 @@
     "sizes": "20/21, 23/24, 25, 26/27",
     "reference": "38091",
     "imageFile": "38091-laranja-rosa"
-  },
-  {
-    "category": "bebe",
-    "title": "Mini Melissa Sweet Love + Snow White (azul Metalizado/vermelho)",
-    "priceOriginal": 159.9,
-    "pricePromo": 63.9,
-    "sizes": "17/18",
-    "reference": "35854",
-    "imageFile": "35854-azul-metalizado-vermelho"
   },
   {
     "category": "bebe",
