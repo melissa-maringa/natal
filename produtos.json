@@ -490,7 +490,7 @@
     "title": "Melissa Flowing Slide + Toy Story Ad (rosa)",
     "priceOriginal": 239.9,
     "pricePromo": 143.9,
-    "sizes": "35, 36",
+    "sizes": "35",
     "reference": "38088",
     "imageFile": "38088-rosa"
   },
@@ -688,18 +688,9 @@
     "title": "Mini Melissa Smash Bb (rosa)",
     "priceOriginal": 139.9,
     "pricePromo": 69.9,
-    "sizes": "17/18, 19, 20/21, 22",
+    "sizes": "17/18, 19, 20/21",
     "reference": "38058",
     "imageFile": "38058-rosa"
-  },
-  {
-    "category": "bebe",
-    "title": "Mini Melissa Smash Bb (preto)",
-    "priceOriginal": 139.9,
-    "pricePromo": 69.9,
-    "sizes": "22",
-    "reference": "38058",
-    "imageFile": "38058-preto"
   },
   {
     "category": "bebe",
@@ -1462,7 +1453,7 @@
     "title": "Melissa Possession Glitter Ad (rosa Glitter Prata)",
     "priceOriginal": 199.9,
     "pricePromo": 99.9,
-    "sizes": "36, 37, 38",
+    "sizes": "37",
     "reference": "35758",
     "imageFile": "35758-rosa-glitter-prata"
   },
@@ -2569,7 +2560,7 @@
     "title": "Melissa X Loop Ad (bege/preto)",
     "priceOriginal": 699.9,
     "pricePromo": 489.9,
-    "sizes": "37, 39",
+    "sizes": "39",
     "reference": "39507",
     "imageFile": "39507-bege-preto"
   },
