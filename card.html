@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerador de Cards Black Friday - Redes Sociais</title>
+    <title>Gerador de Cards Natal & Ano Novo - Redes Sociais</title>
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- FontAwesome CDN -->
@@ -15,23 +15,24 @@
 
     <style>
         :root {
-            --bf-black: #000000;
-            --bf-yellow: #ffcc00;
-            --bf-dark: #121212;
+            --xmas-red: #8b0e21;
+            --xmas-dark: #5c0714;
+            --xmas-gold: #f5c542;
+            --xmas-pine: #0f6b41;
         }
 
         body {
-            background-color: #141414;
+            background-color: #1f0a0e;
             color: #ffffff;
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
             padding-bottom: 5rem;
         }
 
-        /* Barra Superior */
+        /* Barra Superior do Painel */
         .admin-header {
-            background-color: var(--bf-black);
-            border-bottom: 3px solid var(--bf-yellow);
-            padding: 1.5rem 1rem;
+            background: linear-gradient(180deg, #3d040d 0%, var(--xmas-dark) 100%);
+            border-bottom: 3px solid var(--xmas-gold);
+            padding: 1.25rem 1rem;
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -39,22 +40,52 @@
         }
 
         .stats-badge {
-            background-color: #222;
-            border: 1px solid #444;
+            background-color: rgba(0, 0, 0, 0.35);
+            border: 1px solid #9e2135;
             color: #fff;
-            padding: 0.5rem 1rem;
+            padding: 0.42rem 0.9rem;
             border-radius: 50px;
             font-weight: 700;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             margin: 0.2rem;
             display: inline-block;
         }
-        .stats-badge b { color: var(--bf-yellow); }
+        .stats-badge b { color: var(--xmas-gold); }
 
-        /* Títulos de Categorias com Botão Baixar Tudo */
+        /* Seletor de Moldura (Abaulada ou Nuvem) */
+        .style-switcher {
+            margin-top: 0.75rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(0,0,0,0.35);
+            padding: 0.35rem 0.6rem;
+            border-radius: 50px;
+            border: 1px solid #9e2135;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn-style-opt {
+            background: transparent;
+            color: #f7dce1;
+            border: 1px solid transparent;
+            border-radius: 50px;
+            padding: 0.32rem 0.85rem;
+            font-size: 0.82rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .btn-style-opt.active {
+            background-color: var(--xmas-gold);
+            color: var(--xmas-dark);
+        }
+
+        /* Títulos de Categorias */
         .cat-title-section {
-            background: linear-gradient(90deg, #000 0%, #222 100%);
-            border-left: 6px solid var(--bf-yellow);
+            background: linear-gradient(90deg, var(--xmas-dark) 0%, #33070e 100%);
+            border-left: 6px solid var(--xmas-gold);
             padding: 0.8rem 1.2rem;
             margin: 2.5rem 0 1.5rem 0;
             border-radius: 0 12px 12px 0;
@@ -69,12 +100,12 @@
             font-weight: 900;
             text-transform: uppercase;
             letter-spacing: 1px;
-            font-size: 1.1rem;
+            font-size: 1.05rem;
         }
 
         .btn-zip-download {
-            background-color: var(--bf-yellow);
-            color: #000;
+            background-color: var(--xmas-gold);
+            color: var(--xmas-dark);
             font-weight: 900;
             border: none;
             border-radius: 8px;
@@ -102,136 +133,259 @@
             align-items: center;
         }
 
-        /* MOLDURA EXTERNA (ISSO GARANTE A MARGEM AMARELA NO ARQUIVO FINAL) */
+        /* MOLDURA EXTERNA DOURADA + INTERNA VINHO NATALINO */
         .social-card {
             width: 340px;
-            background-color: var(--bf-yellow); /* Margem Amarela Real */
-            padding: 5px; /* Espessura da margem amarela */
-            border-radius: 18px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            background-color: var(--xmas-gold);
+            padding: 5px;
+            border-radius: 20px;
+            box-shadow: 0 10px 28px rgba(0,0,0,0.5);
             box-sizing: border-box;
             display: inline-block;
         }
 
-        /* CORPO INTERNO COM BORDA PRETA */
         .social-card-inner {
             background-color: #ffffff;
             color: #111111;
-            border-radius: 13px;
+            border-radius: 15px;
             overflow: hidden;
-            border: 3px solid var(--bf-black); /* Borda Preta Interna */
+            border: 3px solid var(--xmas-dark);
             position: relative;
         }
 
-        /* Faixa Superior Black Friday */
+        /* Faixa Superior Natalina */
         .card-top-banner {
-            background-color: var(--bf-black);
-            color: var(--bf-yellow);
+            background: linear-gradient(90deg, var(--xmas-dark) 0%, var(--xmas-red) 50%, var(--xmas-dark) 100%);
+            color: var(--xmas-gold);
             text-align: center;
-            font-size: 0.8rem;
+            font-size: 0.74rem;
             font-weight: 900;
-            padding: 0.45rem 0.2rem;
-            letter-spacing: 1px;
+            padding: 0.52rem 0.35rem;
+            letter-spacing: 0.8px;
             text-transform: uppercase;
-            border-bottom: 2px solid var(--bf-yellow);
+            border-bottom: 2px solid var(--xmas-gold);
         }
 
-        .img-box {
+        /* PALCO FESTIVO DA FOTO (Acaba com o fundo branco solto) */
+        .img-stage {
             width: 100%;
-            height: 310px;
+            background: radial-gradient(circle at 50% 45%, #a31228 0%, var(--xmas-dark) 100%);
             position: relative;
-            background-color: #fbfbfb;
             display: flex;
             align-items: center;
             justify-content: center;
+            padding: 46px 20px 24px 20px;
+            overflow: hidden;
+            border-bottom: 2px solid #f0e4e6;
         }
 
-        .product-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
+        /* Estrelinhas decorativas sutis nos cantos do palco */
+        .sparkle {
+            position: absolute;
+            color: rgba(245, 197, 66, 0.55);
+            font-size: 0.9rem;
+            pointer-events: none;
+            user-select: none;
+            z-index: 1;
         }
+        .sp-1 { top: 44px; left: 16px; font-size: 1rem; }
+        .sp-2 { bottom: 16px; right: 16px; font-size: 1.1rem; }
+        .sp-3 { bottom: 24px; left: 20px; font-size: 0.75rem; }
 
-        /* Etiqueta % OFF */
+        /* Etiquetas sobre o palco */
         .card-discount-badge {
             position: absolute;
             top: 10px;
             right: 10px;
-            background-color: var(--bf-black);
-            color: var(--bf-yellow);
+            background-color: var(--xmas-red);
+            color: var(--xmas-gold);
             font-weight: 900;
-            font-size: 0.85rem;
-            padding: 0.35rem 0.7rem;
+            font-size: 0.84rem;
+            padding: 0.32rem 0.68rem;
             border-radius: 8px;
-            border: 1.5px solid var(--bf-yellow);
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            border: 1.5px solid var(--xmas-gold);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.35);
+            z-index: 10;
         }
 
+        .card-scarcity-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: var(--xmas-pine);
+            color: #ffffff;
+            font-weight: 900;
+            font-size: 0.68rem;
+            padding: 0.32rem 0.6rem;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.4);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            text-transform: uppercase;
+            z-index: 10;
+        }
+
+        /* ESTILO 1: MOLDURA ABAULADA (ARCO ELEGANTE) */
+        .frame-arch .photo-frame {
+            width: 264px;
+            height: 270px;
+            background-color: #ffffff;
+            border-radius: 84px 84px 24px 24px;
+            border: 3px solid var(--xmas-gold);
+            padding: 18px 14px 12px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.35);
+            position: relative;
+            z-index: 2;
+            overflow: hidden;
+        }
+        .frame-arch .cloud-bumps { display: none; }
+        .frame-arch .product-img {
+            width: 232px;
+            height: 232px;
+            object-fit: contain;
+            border-radius: 50px 50px 14px 14px;
+        }
+
+        /* ESTILO 2: MOLDURA NUVEM (100% COMPATÍVEL COM HTML2CANVAS) */
+        .frame-cloud .img-stage {
+            padding: 54px 20px 38px 20px;
+        }
+        .frame-cloud .photo-frame {
+            width: 224px;
+            height: 224px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2;
+        }
+        .frame-cloud .cloud-core {
+            position: absolute;
+            inset: 0;
+            background-color: #ffffff;
+            border-radius: 28px;
+            z-index: 2;
+        }
+        .frame-cloud .cloud-bumps {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+        }
+        .cb-g, .cb-w {
+            position: absolute;
+            border-radius: 50%;
+        }
+        .cb-g { background-color: var(--xmas-gold); z-index: 1; }
+        .cb-w { background-color: #ffffff; z-index: 2; }
+
+        /* 8 gomos formando a nuvem com contorno dourado contínuo */
+        .b1-g { top: -18px; left: -14px; width: 84px; height: 84px; }
+        .b1-w { top: -15px; left: -11px; width: 78px; height: 78px; }
+
+        .b2-g { top: -28px; left: 60px; width: 104px; height: 104px; }
+        .b2-w { top: -25px; left: 63px; width: 98px; height: 98px; }
+
+        .b3-g { top: -18px; right: -14px; width: 84px; height: 84px; }
+        .b3-w { top: -15px; right: -11px; width: 78px; height: 78px; }
+
+        .b4-g { top: 58px; left: -26px; width: 108px; height: 108px; }
+        .b4-w { top: 61px; left: -23px; width: 102px; height: 102px; }
+
+        .b5-g { top: 58px; right: -26px; width: 108px; height: 108px; }
+        .b5-w { top: 61px; right: -23px; width: 102px; height: 102px; }
+
+        .b6-g { bottom: -18px; left: -14px; width: 84px; height: 84px; }
+        .b6-w { bottom: -15px; left: -11px; width: 78px; height: 78px; }
+
+        .b7-g { bottom: -28px; left: 60px; width: 104px; height: 104px; }
+        .b7-w { bottom: -25px; left: 63px; width: 98px; height: 98px; }
+
+        .b8-g { bottom: -18px; right: -14px; width: 84px; height: 84px; }
+        .b8-w { bottom: -15px; right: -11px; width: 78px; height: 78px; }
+
+        .frame-cloud .product-img {
+            position: relative;
+            z-index: 3;
+            width: 206px;
+            height: 206px;
+            object-fit: contain;
+            border-radius: 20px;
+        }
+
+        /* CONTEÚDO INFERIOR DO CARD */
         .card-body-content {
-            padding: 1rem;
+            padding: 0.95rem 1rem 1rem 1rem;
             background-color: #ffffff;
         }
 
         .card-product-title {
-            font-size: 1rem;
+            font-size: 0.98rem;
             font-weight: 900;
             color: #111111;
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.4rem;
             line-height: 1.25;
-            min-height: 2.5rem;
+            min-height: 2.45rem;
         }
 
         .card-price-container {
             display: flex;
             align-items: baseline;
             gap: 8px;
-            margin-bottom: 0.6rem;
+            margin-bottom: 0.15rem;
         }
 
         .card-price-new {
             font-size: 1.75rem;
             font-weight: 900;
-            color: #000000;
+            color: var(--xmas-red);
             letter-spacing: -1px;
             margin: 0;
         }
 
         .card-price-old {
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             color: #888888;
             text-decoration: line-through;
             font-weight: 700;
             margin: 0;
         }
 
-        /* Caixa de Numeração */
+        .card-savings {
+            font-size: 0.76rem;
+            font-weight: 800;
+            color: #15803d;
+            margin-bottom: 0.55rem;
+        }
+
         .card-sizes-box {
-            background-color: #fffdf5;
-            border: 1.5px dashed var(--bf-yellow);
+            background-color: #fffaf0;
+            border: 1.5px dashed #d4af37;
             border-radius: 8px;
-            padding: 0.55rem;
+            padding: 0.52rem;
             text-align: center;
         }
 
         .card-sizes-label {
-            font-size: 0.68rem;
+            font-size: 0.66rem;
             color: #555555;
             font-weight: 900;
             text-transform: uppercase;
             display: block;
-            margin-bottom: 0.2rem;
+            margin-bottom: 0.15rem;
         }
 
         .card-sizes-numbers {
-            font-size: 1.05rem;
+            font-size: 1.02rem;
             font-weight: 900;
             color: #000000;
         }
 
         /* Botão de Download Individual */
         .btn-download-single {
-            background-color: var(--bf-yellow);
-            color: #000;
+            background-color: var(--xmas-gold);
+            color: var(--xmas-dark);
             font-weight: 900;
             border: none;
             border-radius: 8px;
@@ -249,18 +403,26 @@
         }
     </style>
 </head>
-<body>
+<body class="frame-arch">
 
-    <!-- CABEÇALHO COM CONTADORES -->
+    <!-- CABEÇALHO COM CONTADORES E SELETOR DE MOLDURA -->
     <header class="admin-header text-center">
-        <h3 class="fw-bold mb-2 text-warning"><i class="fa-solid fa-camera"></i> Gerador de Cards para Redes Sociais</h3>
-        <p class="text-muted small mb-3">Ordenado por <b>Menor Preço</b> • Baixe individualmente ou baixe a categoria inteira em ZIP.</p>
+        <h3 class="fw-bold mb-2 text-warning"><i class="fa-solid fa-gifts"></i> Gerador de Cards Natal &amp; Ano Novo</h3>
+        <p class="text-light opacity-75 small mb-2">Ordenado por <b>Menor Preço</b> • Escolha o estilo da moldura e baixe para os Stories!</p>
         
         <div id="statsBar">
             <span class="stats-badge">Total Geral: <b id="totalCount">0</b></span>
             <span class="stats-badge">👶 Mini (Bebê): <b id="miniCount">0</b></span>
             <span class="stats-badge">👧 Mel (Infantil): <b id="melCount">0</b></span>
             <span class="stats-badge">👠 Adulto: <b id="adultoCount">0</b></span>
+        </div>
+
+        <div>
+            <div class="style-switcher">
+                <span class="small fw-bold text-warning px-2">Moldura:</span>
+                <button type="button" class="btn-style-opt active" onclick="setFrameStyle('frame-arch', this)">🏛️ Abaulada (Arco)</button>
+                <button type="button" class="btn-style-opt" onclick="setFrameStyle('frame-cloud', this)">☁️ Nuvem Natalina</button>
+            </div>
         </div>
     </header>
 
@@ -293,7 +455,7 @@
         <!-- SEÇÃO 3: ADULTO -->
         <div class="cat-title-section">
             <div class="cat-title-text">
-                <span>👠 ADULTO (33 ao 40)</span>
+                <span>👠 ADULTO (33 ao 40+)</span>
                 <span class="badge bg-warning text-dark fs-6 ms-2" id="badgeAdulto">0</span>
             </div>
             <button class="btn-zip-download" onclick="downloadCategoryZip('gridAdulto', 'ADULTO', this)">
@@ -307,34 +469,59 @@
     <script>
         let allProducts = [];
 
+        const PLACEHOLDER_SVG = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(
+            '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500"><rect width="500" height="500" fill="#f3f3f3"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#999999" font-family="Arial, sans-serif" font-size="28" font-weight="bold">Melissa</text></svg>'
+        );
+
         function formatMoney(value) { return value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }); }
         function calculateDiscount(oldP, newP) { return Math.round(((oldP - newP) / oldP) * 100); }
 
-        function handleImageError(imgElement, reference) {
-            const currentSrc = imgElement.src;
-            if (currentSrc.includes('.avif') && !imgElement.dataset.triedWebp) {
-                imgElement.dataset.triedWebp = "true";
-                imgElement.src = currentSrc.replace('.avif', '.webp');
-            } else if (currentSrc.includes('.webp') && !imgElement.dataset.triedJpg) {
-                imgElement.dataset.triedJpg = "true";
-                imgElement.src = currentSrc.replace('.webp', '.jpg');
-            } else if (currentSrc.includes('.jpg') && !imgElement.dataset.triedPng) {
-                imgElement.dataset.triedPng = "true";
-                imgElement.src = currentSrc.replace('.jpg', '.png');
-            } else if (!imgElement.dataset.triedDefaultAvif) {
-                imgElement.dataset.triedDefaultAvif = "true";
-                imgElement.src = `img/${reference}.avif`; 
-            } else if (!imgElement.dataset.triedDefaultWebp) {
-                imgElement.dataset.triedDefaultWebp = "true";
-                imgElement.src = `img/${reference}.webp`; 
-            } else if (!imgElement.dataset.triedDefaultJpg) {
-                imgElement.dataset.triedDefaultJpg = "true";
-                imgElement.src = `img/${reference}.jpg`; 
-            } else if (!imgElement.dataset.triedDefaultPng) {
-                imgElement.dataset.triedDefaultPng = "true";
-                imgElement.src = `img/${reference}.png`; 
+        function setFrameStyle(styleClass, btn) {
+            document.body.classList.remove('frame-arch', 'frame-cloud');
+            document.body.classList.add(styleClass);
+            document.querySelectorAll('.btn-style-opt').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
+
+        // Corrige a categoria MEL (Infantil) automaticamente
+        function getNormalizedCategory(product) {
+            if (product.category === 'infantil') return 'infantil';
+            if (product.category === 'bebe') {
+                const titleBase = (product.title || '').split('(')[0];
+                if (/\b(inf|in|mel)\b/i.test(titleBase) || /\b(29|30|31|32|33)\b/.test(product.sizes || '')) {
+                    return 'infantil';
+                }
+            }
+            return product.category;
+        }
+
+        // Carregamento rápido começando em .webp com fallback seguro sem CORS externo
+        function handleImageError(imgElement) {
+            const imgName = imgElement.dataset.img;
+            const reference = imgElement.dataset.ref;
+            const step = parseInt(imgElement.dataset.step || "0", 10);
+            imgElement.dataset.step = step + 1;
+
+            const tentativas = [
+                `img/${imgName}.avif`,
+                `img/${imgName}.jpg`,
+                `img/${imgName}.png`
+            ];
+
+            if (reference && reference !== 'undefined' && reference !== imgName) {
+                tentativas.push(
+                    `img/${reference}.webp`,
+                    `img/${reference}.avif`,
+                    `img/${reference}.jpg`,
+                    `img/${reference}.png`
+                );
+            }
+
+            if (step < tentativas.length) {
+                imgElement.src = tentativas[step];
             } else {
-                imgElement.src = 'https://via.placeholder.com/500x500?text=Melissa'; 
+                imgElement.onerror = null;
+                imgElement.src = PLACEHOLDER_SVG;
             }
         }
 
@@ -352,7 +539,7 @@
                 backgroundColor: null
             }).then(canvas => {
                 const link = document.createElement('a');
-                link.download = `CARD-${fileName}.png`;
+                link.download = `NATAL-${fileName}.png`;
                 link.href = canvas.toDataURL('image/png');
                 link.click();
 
@@ -396,15 +583,15 @@
                 });
 
                 const base64Data = canvas.toDataURL('image/png').replace(/^data:image\/png;base64,/, "");
-                zip.file(`CARD-${fileName}.png`, base64Data, {base64: true});
+                zip.file(`NATAL-${fileName}.png`, base64Data, {base64: true});
             }
 
-            btn.innerHTML = `<i class="fa-solid fa-compacting fa-spin"></i> Compactando ZIP...`;
+            btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Compactando ZIP...`;
             const zipBlob = await zip.generateAsync({type: "blob"});
             
             const link = document.createElement('a');
             link.href = URL.createObjectURL(zipBlob);
-            link.download = `CARDS-${categoryName}.zip`;
+            link.download = `CARDS-NATAL-${categoryName}.zip`;
             link.click();
             URL.revokeObjectURL(link.href);
 
@@ -417,20 +604,47 @@
 
         function createCardHtml(product, index) {
             const discount = calculateDiscount(product.priceOriginal, product.pricePromo);
+            const savings = product.priceOriginal - product.pricePromo;
             const imgName = product.imageFile || product.reference;
+            const ref = product.reference || '';
             const cardUniqueId = `card-node-${index}`;
+
+            const tamanhos = (product.sizes || '').split(/[,|]/).map(s => s.trim()).filter(Boolean);
+            const isLastSize = tamanhos.length === 1 && tamanhos[0].toUpperCase() !== 'UN' && !tamanhos[0].toLowerCase().includes('consulte');
+
+            const scarcityHtml = isLastSize ? '<div class="card-scarcity-badge">✨ Último Número</div>' : '';
+            const savingsHtml = savings > 1 ? `<div class="card-savings">🎁 Economize ${formatMoney(savings)}</div>` : '';
 
             return `
                 <div class="card-wrapper mb-4">
-                    <!-- MOLDURA EXTERNA (AMARELA) + INTERNA (PRETA) -->
+                    <!-- MOLDURA DO CARD (O QUE SERÁ BAIXADO COMO IMAGEM) -->
                     <div class="social-card" id="${cardUniqueId}" data-filename="${imgName}">
                         <div class="social-card-inner">
                             <div class="card-top-banner">
-                                <i class="fa-solid fa-bolt"></i> BLACK FRIDAY • CLUBE MARINGÁ PARK
+                                ✨ NATAL &amp; ANO NOVO • MARINGÁ PARK ✨
                             </div>
-                            <div class="img-box">
+                            <div class="img-stage">
+                                <span class="sparkle sp-1">✦</span>
+                                <span class="sparkle sp-2">✦</span>
+                                <span class="sparkle sp-3">✦</span>
+
+                                ${scarcityHtml}
                                 <div class="card-discount-badge"><i class="fa-solid fa-tag"></i> ${discount}% OFF</div>
-                                <img src="img/${imgName}.avif" alt="${product.title}" class="product-img" onerror="handleImageError(this, '${product.reference}')">
+
+                                <div class="photo-frame">
+                                    <div class="cloud-bumps">
+                                        <div class="cb-g b1-g"></div><div class="cb-w b1-w"></div>
+                                        <div class="cb-g b2-g"></div><div class="cb-w b2-w"></div>
+                                        <div class="cb-g b3-g"></div><div class="cb-w b3-w"></div>
+                                        <div class="cb-g b4-g"></div><div class="cb-w b4-w"></div>
+                                        <div class="cb-g b5-g"></div><div class="cb-w b5-w"></div>
+                                        <div class="cb-g b6-g"></div><div class="cb-w b6-w"></div>
+                                        <div class="cb-g b7-g"></div><div class="cb-w b7-w"></div>
+                                        <div class="cb-g b8-g"></div><div class="cb-w b8-w"></div>
+                                        <div class="cloud-core"></div>
+                                    </div>
+                                    <img src="img/${imgName}.webp" data-img="${imgName}" data-ref="${ref}" alt="${product.title}" class="product-img" onerror="handleImageError(this)">
+                                </div>
                             </div>
                             <div class="card-body-content">
                                 <div class="card-product-title">${product.title}</div>
@@ -438,8 +652,9 @@
                                     <span class="card-price-new">${formatMoney(product.pricePromo)}</span>
                                     <span class="card-price-old">${formatMoney(product.priceOriginal)}</span>
                                 </div>
+                                ${savingsHtml}
                                 <div class="card-sizes-box">
-                                    <span class="card-sizes-label">NÚMEROS NA PROMOÇÃO:</span>
+                                    <span class="card-sizes-label">NÚMEROS DISPONÍVEIS:</span>
                                     <span class="card-sizes-numbers">${product.sizes}</span>
                                 </div>
                             </div>
@@ -458,15 +673,18 @@
             fetch('produtos.json')
                 .then(res => res.json())
                 .then(data => {
-                    allProducts = data;
+                    allProducts = data.map(p => ({
+                        ...p,
+                        _cat: getNormalizedCategory(p)
+                    }));
 
                     // 1. ORDENAR PELO MENOR PREÇO PROMOCIONAL
                     allProducts.sort((a, b) => a.pricePromo - b.pricePromo);
 
                     // 2. SEPARAR CATEGORIAS
-                    const bebeList = allProducts.filter(p => p.category === 'bebe');
-                    const infantilList = allProducts.filter(p => p.category === 'infantil');
-                    const adultoList = allProducts.filter(p => p.category === 'adulto');
+                    const bebeList = allProducts.filter(p => p._cat === 'bebe');
+                    const infantilList = allProducts.filter(p => p._cat === 'infantil');
+                    const adultoList = allProducts.filter(p => p._cat === 'adulto');
 
                     // 3. CONTADORES DO TOPO
                     document.getElementById('totalCount').innerText = allProducts.length;
@@ -482,13 +700,19 @@
                     let indexCounter = 0;
 
                     const gridBebe = document.getElementById('gridBebe');
-                    bebeList.forEach(p => { gridBebe.innerHTML += createCardHtml(p, indexCounter++); });
+                    let htmlBebe = '';
+                    bebeList.forEach(p => { htmlBebe += createCardHtml(p, indexCounter++); });
+                    gridBebe.innerHTML = htmlBebe;
 
                     const gridInfantil = document.getElementById('gridInfantil');
-                    infantilList.forEach(p => { gridInfantil.innerHTML += createCardHtml(p, indexCounter++); });
+                    let htmlInfantil = '';
+                    infantilList.forEach(p => { htmlInfantil += createCardHtml(p, indexCounter++); });
+                    gridInfantil.innerHTML = htmlInfantil;
 
                     const gridAdulto = document.getElementById('gridAdulto');
-                    adultoList.forEach(p => { gridAdulto.innerHTML += createCardHtml(p, indexCounter++); });
+                    let htmlAdulto = '';
+                    adultoList.forEach(p => { htmlAdulto += createCardHtml(p, indexCounter++); });
+                    gridAdulto.innerHTML = htmlAdulto;
                 })
                 .catch(err => {
                     console.error("Erro ao carregar produtos.json", err);
