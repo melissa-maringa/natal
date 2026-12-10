@@ -298,15 +298,6 @@
   },
   {
     "category": "adulto",
-    "title": "Melissa Free Low Print Ad (preto/marrom)",
-    "priceOriginal": 249.9,
-    "pricePromo": 99.9,
-    "sizes": "33/34",
-    "reference": "37830",
-    "imageFile": "37830-preto-marrom"
-  },
-  {
-    "category": "adulto",
     "title": "Melissa Free Thong Low Ad (preto)",
     "priceOriginal": 199.9,
     "pricePromo": 99.9,
@@ -1012,7 +1003,7 @@
     "title": "Melissa Soft Ballerina Platform Ad (preto/branco)",
     "priceOriginal": 299.9,
     "pricePromo": 179.9,
-    "sizes": "37",
+    "sizes": "35, 37",
     "reference": "37858",
     "imageFile": "37858-preto-branco"
   },
@@ -1417,7 +1408,7 @@
     "title": "Melissa Papete + Bo.bo Ad (verde/dourado)",
     "priceOriginal": 289.9,
     "pricePromo": 115.9,
-    "sizes": "33/34, 35, 36, 37",
+    "sizes": "33/34, 35, 36",
     "reference": "35996",
     "imageFile": "35996-verde-dourado"
   },
@@ -1528,15 +1519,6 @@
     "sizes": "38",
     "reference": "35963",
     "imageFile": "35963-bege-prata"
-  },
-  {
-    "category": "adulto",
-    "title": "Melissa Stripes M Lover Metallic Ad (preto Metalizado/prata)",
-    "priceOriginal": 169.9,
-    "pricePromo": 67.9,
-    "sizes": "37",
-    "reference": "37154",
-    "imageFile": "37154-preto-metalizado-prata"
   },
   {
     "category": "adulto",
@@ -2386,15 +2368,6 @@
   },
   {
     "category": "bebe",
-    "title": "Mini Melissa Hip Heart Ballerina Bb (rosa Medio)",
-    "priceOriginal": 139.9,
-    "pricePromo": 69.9,
-    "sizes": "20/21",
-    "reference": "37783",
-    "imageFile": "37783-rosa-medio"
-  },
-  {
-    "category": "bebe",
     "title": "Mini Melissa Pollen Bb (prata/ouro/lilas)",
     "priceOriginal": 149.9,
     "pricePromo": 89.9,
@@ -2410,15 +2383,6 @@
     "sizes": "20/21",
     "reference": "38054",
     "imageFile": "38054-rosa-perolado"
-  },
-  {
-    "category": "bebe",
-    "title": "Mini Melissa Pollen Bb (azul Perolado)",
-    "priceOriginal": 149.9,
-    "pricePromo": 89.9,
-    "sizes": "20/21",
-    "reference": "38054",
-    "imageFile": "38054-azul-perolado"
   },
   {
     "category": "bebe",
