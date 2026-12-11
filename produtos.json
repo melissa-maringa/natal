@@ -1,6 +1,24 @@
 [
   {
     "category": "adulto",
+    "title": "Melissa Voyage (laranja/branco)",
+    "priceOriginal": 31.9,
+    "pricePromo": 0.01,
+    "sizes": "UN",
+    "reference": "42167",
+    "imageFile": "42167-laranja-branco"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa Voyage (rosa)",
+    "priceOriginal": 31.9,
+    "pricePromo": 0.01,
+    "sizes": "UN",
+    "reference": "42167",
+    "imageFile": "42167-rosa"
+  },
+  {
+    "category": "adulto",
     "title": "Melissa Pet Collar (amarelo)",
     "priceOriginal": 69.9,
     "pricePromo": 27.9,
@@ -877,7 +895,7 @@
     "title": "Melissa Kick Off Sandal Ad (bege/glitter)",
     "priceOriginal": 299.9,
     "pricePromo": 149.9,
-    "sizes": "36, 38",
+    "sizes": "36",
     "reference": "32823",
     "imageFile": "32823-bege-glitter"
   },
@@ -949,7 +967,7 @@
     "title": "Melissa Pop Platform Ad (preto)",
     "priceOriginal": 299.9,
     "pricePromo": 179.9,
-    "sizes": "35",
+    "sizes": "35, 36",
     "reference": "38134",
     "imageFile": "38134-preto"
   },
@@ -1510,15 +1528,6 @@
     "sizes": "38",
     "reference": "35963",
     "imageFile": "35963-vermelho"
-  },
-  {
-    "category": "adulto",
-    "title": "Melissa Stripes M Lover Ad (bege/prata)",
-    "priceOriginal": 159.9,
-    "pricePromo": 95.9,
-    "sizes": "38",
-    "reference": "35963",
-    "imageFile": "35963-bege-prata"
   },
   {
     "category": "adulto",
@@ -2497,7 +2506,7 @@
     "title": "Melissa X Beat I Ad (preto/prata)",
     "priceOriginal": 399.9,
     "pricePromo": 199.9,
-    "sizes": "34, 35, 36, 37",
+    "sizes": "34, 35, 36",
     "reference": "39505",
     "imageFile": "39505-preto-prata"
   },
@@ -2635,5 +2644,14 @@
     "sizes": "28, 33",
     "reference": "39512",
     "imageFile": "39512-azul"
+  },
+  {
+    "category": "adulto",
+    "title": "Spray Home Spray  Exclusivo Melissa (unico)",
+    "priceOriginal": 79.9,
+    "pricePromo": 19.9,
+    "sizes": "UN",
+    "reference": "00128",
+    "imageFile": "00128-unico"
   }
 ]
