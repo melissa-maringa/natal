@@ -73,15 +73,6 @@
   },
   {
     "category": "bebe",
-    "title": "Mini Melissa Discover Bag + Paw Patr (rosa/amarelo)",
-    "priceOriginal": 139.9,
-    "pricePromo": 83.9,
-    "sizes": "UN",
-    "reference": "34508",
-    "imageFile": "34508-rosa-amarelo"
-  },
-  {
-    "category": "bebe",
     "title": "Mini Melissa Discover Bag + Paw Patr (azul/vermelho)",
     "priceOriginal": 139.9,
     "pricePromo": 83.9,
@@ -580,7 +571,7 @@
     "title": "Melissa Camp Ad (bege)",
     "priceOriginal": 369.9,
     "pricePromo": 221.9,
-    "sizes": "35, 36, 37",
+    "sizes": "35, 36",
     "reference": "38025",
     "imageFile": "38025-bege"
   },
@@ -886,7 +877,7 @@
     "title": "Melissa M Lover Thong Platform Ad (preto)",
     "priceOriginal": 249.9,
     "pricePromo": 149.9,
-    "sizes": "37",
+    "sizes": "36, 37",
     "reference": "37914",
     "imageFile": "37914-preto"
   },
@@ -931,7 +922,7 @@
     "title": "Melissa Pop Platform Ad (preto)",
     "priceOriginal": 299.9,
     "pricePromo": 179.9,
-    "sizes": "35, 36",
+    "sizes": "36",
     "reference": "38134",
     "imageFile": "38134-preto"
   },
@@ -1075,7 +1066,7 @@
     "title": "Melissa Sun Leblon Ad (vermelho)",
     "priceOriginal": 199.9,
     "pricePromo": 119.9,
-    "sizes": "35, 36, 37",
+    "sizes": "35, 36",
     "reference": "38062",
     "imageFile": "38062-vermelho"
   },
@@ -1165,7 +1156,7 @@
     "title": "Mini Melissa Kick Off Sandal Inf (rosa)",
     "priceOriginal": 269.9,
     "pricePromo": 107.9,
-    "sizes": "26/27",
+    "sizes": "26/27, 29",
     "reference": "35692",
     "imageFile": "35692-rosa"
   },
@@ -1381,7 +1372,7 @@
     "title": "Melissa Mar M Lover Ad (preto/prata)",
     "priceOriginal": 179.9,
     "pricePromo": 71.9,
-    "sizes": "36, 38",
+    "sizes": "36, 38, 39/40",
     "reference": "36111",
     "imageFile": "36111-preto-prata"
   },
@@ -1489,7 +1480,7 @@
     "title": "Melissa Stripes M Lover Ad (preto/amarelo)",
     "priceOriginal": 159.9,
     "pricePromo": 95.9,
-    "sizes": "38",
+    "sizes": "37, 38",
     "reference": "35963",
     "imageFile": "35963-preto-amarelo"
   },
