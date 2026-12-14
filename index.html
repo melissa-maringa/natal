@@ -80,16 +80,31 @@
             text-transform: uppercase;
         }
 
+        /* Faixa no Header Enxuta */
         .trust-strip {
-            margin-top: 0.9rem;
+            margin-top: 0.85rem;
             padding-top: 0.75rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.16);
-            color: #f8e8eb;
+            border-top: 1px solid rgba(255, 255, 255, 0.18);
+            color: #ffffff;
             font-size: 0.76rem;
             font-weight: 600;
             line-height: 1.4;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            align-items: center;
         }
-        .trust-strip span { color: var(--xmas-gold); font-weight: 800; }
+        .trust-strip .pill-online {
+            background-color: rgba(0, 0, 0, 0.35);
+            border: 1px solid var(--xmas-gold);
+            color: var(--xmas-gold);
+            padding: 0.18rem 0.65rem;
+            border-radius: 6px;
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
 
         /* Barra Fixa Exclusiva de Numerações */
         .category-wrapper {
@@ -187,11 +202,37 @@
             }
         }
 
+        /* Container do Aviso Pré-Catálogo */
+        .rules-container {
+            width: 100%;
+            max-width: 960px;
+            margin: 1rem auto 0 auto;
+            padding: 0 0.75rem;
+        }
+
+        .rules-banner {
+            background-color: #fff8e7;
+            border: 1.5px solid var(--xmas-gold);
+            border-left: 5px solid var(--xmas-red);
+            border-radius: 10px;
+            padding: 0.8rem 1rem;
+            font-size: 0.82rem;
+            line-height: 1.45;
+            color: #2c1a1d;
+            box-shadow: 0 3px 10px rgba(92, 7, 20, 0.06);
+        }
+        .rules-banner strong {
+            color: var(--xmas-red);
+            display: block;
+            font-size: 0.86rem;
+            margin-bottom: 0.2rem;
+        }
+
         /* Grid de Produtos */
         .product-grid {
             width: 100%;
             max-width: 960px;
-            margin: 1.25rem auto 0 auto;
+            margin: 1rem auto 0 auto;
             padding: 0 0.75rem;
         }
 
@@ -304,7 +345,7 @@
             border: 1px dashed #d4af37;
             border-radius: 8px;
             padding: 0.6rem;
-            margin-bottom: 1rem;
+            margin-bottom: 0.85rem;
             text-align: center;
         }
 
@@ -367,6 +408,15 @@
             background-color: #1ebc57;
         }
 
+        /* Micro-nota abaixo do botão WhatsApp */
+        .btn-micro-note {
+            text-align: center;
+            font-size: 0.71rem;
+            font-weight: 700;
+            color: #6b7280;
+            margin-top: 0.45rem;
+        }
+
         .status-msg {
             text-align: center;
             margin-top: 2rem;
@@ -385,6 +435,113 @@
             margin-top: 2rem;
             border-top: 3px solid var(--xmas-gold);
         }
+
+        /* Modal Pop-up */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.72);
+            backdrop-filter: blur(3px);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease;
+        }
+        .modal-overlay.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .modal-box {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+            border: 2px solid var(--xmas-gold);
+            transform: translateY(15px);
+            transition: transform 0.25s ease;
+        }
+        .modal-overlay.open .modal-box {
+            transform: translateY(0);
+        }
+
+        .modal-header-festive {
+            background: linear-gradient(135deg, var(--xmas-dark) 0%, var(--xmas-red) 100%);
+            padding: 1.1rem 1.25rem;
+            text-align: center;
+            border-bottom: 3px solid var(--xmas-gold);
+        }
+        .modal-header-tag {
+            display: inline-block;
+            background-color: var(--xmas-gold);
+            color: var(--xmas-dark);
+            font-size: 0.68rem;
+            font-weight: 900;
+            padding: 0.2rem 0.7rem;
+            border-radius: 50px;
+            text-transform: uppercase;
+            margin-bottom: 0.35rem;
+        }
+        .modal-header-festive h3 {
+            margin: 0;
+            color: #ffffff;
+            font-size: 1.2rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .modal-body {
+            padding: 1.15rem 1.25rem 1.25rem 1.25rem;
+        }
+
+        .rule-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            background-color: #faf7f6;
+            border: 1px solid #f0e4e6;
+            border-radius: 10px;
+            padding: 0.7rem 0.8rem;
+            margin-bottom: 0.65rem;
+        }
+        .rule-icon {
+            font-size: 1.3rem;
+            line-height: 1.1;
+            flex-shrink: 0;
+        }
+        .rule-text {
+            font-size: 0.82rem;
+            line-height: 1.38;
+            color: #374151;
+        }
+        .rule-text b {
+            display: block;
+            color: var(--xmas-red);
+            font-size: 0.86rem;
+            margin-bottom: 1px;
+        }
+
+        .btn-close-modal {
+            width: 100%;
+            background: linear-gradient(90deg, var(--xmas-dark) 0%, var(--xmas-red) 100%);
+            color: var(--xmas-gold);
+            border: 2px solid var(--xmas-gold);
+            border-radius: 10px;
+            padding: 0.85rem;
+            font-size: 0.92rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            cursor: pointer;
+            margin-top: 0.4rem;
+            letter-spacing: 0.4px;
+        }
+        .btn-close-modal:active { transform: scale(0.98); }
 
         @media (min-width: 576px) {
             .product-grid {
@@ -407,7 +564,8 @@
         <h2 class="header-subtitle">Maringá Park • Seleção de Fim de Ano</h2>
         
         <div class="trust-strip">
-            <span>📍</span> Retire no Maringá Park &nbsp;•&nbsp; <span>🛵</span> Entrega na região &nbsp;•&nbsp; <span>💳</span> Pix e Cartão
+            <span class="pill-online">Exclusivo WhatsApp</span>
+            <div>🛵 Delivery na região &nbsp;•&nbsp; 🛍️ Retirada Pronta (sem fila)</div>
         </div>
     </header>
 
@@ -416,6 +574,13 @@
             <button type="button" class="scroll-arrow" onclick="scrollSizes(-180)" aria-label="Rolar para esquerda">&#8249;</button>
             <div class="size-filter-container" id="sizeFilterBar"></div>
             <button type="button" class="scroll-arrow" onclick="scrollSizes(180)" aria-label="Rolar para direita">&#8250;</button>
+        </div>
+    </div>
+
+    <div class="rules-container">
+        <div class="rules-banner">
+            <strong>📲 Vendas Exclusivas pelo WhatsApp:</strong>
+            Estes preços promocionais são válidos apenas pelo link (não aplicados no balcão). Peça com o Léo para receber por <b>Delivery</b> ou <b>Retirada Pronta</b> (pacote já embalado, sem filas)!
         </div>
     </div>
 
@@ -428,6 +593,45 @@
     <footer class="legal-box">
         Venda sujeita à disponibilidade de numeração na hora do atendimento pelo WhatsApp.
     </footer>
+
+    <!-- POP-UP MODAL INFORMATIVO -->
+    <div class="modal-overlay open" id="welcomeModal" onclick="if(event.target === this) closeModal()">
+        <div class="modal-box">
+            <div class="modal-header-festive">
+                <div class="modal-header-tag">✨ Vendas Online</div>
+                <h3>Ofertas Exclusivas<br>do Catálogo</h3>
+            </div>
+            <div class="modal-body">
+                <div class="rule-item">
+                    <div class="rule-icon">🏷️</div>
+                    <div class="rule-text">
+                        <b>Exclusivo pelo WhatsApp</b>
+                        Preços promocionais válidos somente para pedidos feitos pelo link (não aplicados no balcão da loja).
+                    </div>
+                </div>
+
+                <div class="rule-item">
+                    <div class="rule-icon">🛵</div>
+                    <div class="rule-text">
+                        <b>Entrega ou Retirada Pronta</b>
+                        Receba por <b>Delivery</b> ou retire seu pacote <b>já embalado</b> no Maringá Park, sem pegar filas!
+                    </div>
+                </div>
+
+                <div class="rule-item">
+                    <div class="rule-icon">⏳</div>
+                    <div class="rule-text">
+                        <b>Peças Únicas</b>
+                        Estoque promocional limitado. Garanta o seu par antes que esgote!
+                    </div>
+                </div>
+
+                <button type="button" class="btn-close-modal" onclick="closeModal()">
+                    Entendi, ver modelos! ✨
+                </button>
+            </div>
+        </div>
+    </div>
 
     <script>
         const whatsappNumber = "554499814406";
@@ -479,6 +683,10 @@
                 .filter(s => s !== '');
         }
 
+        function closeModal() {
+            document.getElementById('welcomeModal').classList.remove('open');
+        }
+
         function getWhatsAppLink(product, chosenSize = '') {
             const tituloLimpo = product.title.trim();
             const listaTamanhos = parseSizes(product.sizes);
@@ -493,7 +701,7 @@
                 linhaTamanho = `\nTamanho: *${finalSize.toUpperCase() === 'UN' ? 'Único' : finalSize}*`;
             }
 
-            const text = `Oi Léo! Tudo bem? Vi as ofertas de *Natal e Ano Novo* e quero verificar a disponibilidade deste modelo:\n\n*${tituloLimpo}*${linhaTamanho}\nPor: *${formatMoney(product.pricePromo)}*`;
+            const text = `Oi Léo! Tudo bem? Vi as ofertas de *Natal e Ano Novo* e quero verificar a disponibilidade deste modelo:\n\n*${tituloLimpo}*${linhaTamanho}\nPor: *${formatMoney(product.pricePromo)}*\n\n(Para Envio ou Retirada Pronta)`;
             return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
         }
 
@@ -637,6 +845,7 @@
                             <a href="${getWhatsAppLink(product, preSelectedSize)}" target="_blank" rel="noopener" class="btn-whatsapp" onclick="handleWaClick(this)">
                                 ${ICON_WHATSAPP} Quero no WhatsApp
                             </a>
+                            <div class="btn-micro-note">Preço do link • Envio ou Retirada Pronta</div>
                         </div>
                     </div>
                 `;
