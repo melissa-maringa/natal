@@ -701,7 +701,7 @@
                 linhaTamanho = `\nTamanho: *${finalSize.toUpperCase() === 'UN' ? 'Único' : finalSize}*`;
             }
 
-            const text = `Oi Léo! Tudo bem? Vi as ofertas de *Natal e Ano Novo* e quero verificar a disponibilidade deste modelo:\n\n*${tituloLimpo}*${linhaTamanho}\nPor: *${formatMoney(product.pricePromo)}*\n\n(Para Envio ou Retirada Pronta)`;
+            const text = `Oi Léo! Tudo bem? Vi as ofertas de *Natal e Ano Novo* e quero verificar a disponibilidade deste modelo:\n\n*${tituloLimpo}*${linhaTamanho}\nPor: *${formatMoney(product.pricePromo)}*\n\n(Para Entrega ou Retirada Pronta)`;
             return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
         }
 
@@ -845,7 +845,7 @@
                             <a href="${getWhatsAppLink(product, preSelectedSize)}" target="_blank" rel="noopener" class="btn-whatsapp" onclick="handleWaClick(this)">
                                 ${ICON_WHATSAPP} Quero no WhatsApp
                             </a>
-                            <div class="btn-micro-note">Preço do link • Envio ou Retirada Pronta</div>
+                            <div class="btn-micro-note">Preço do link • Entrega ou Retirada Pronta</div>
                         </div>
                     </div>
                 `;
