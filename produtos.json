@@ -319,7 +319,7 @@
     "title": "Melissa M Lover Flip Flop Ad (bege/bege)",
     "priceOriginal": 139.9,
     "pricePromo": 83.9,
-    "sizes": "36, 37, 38",
+    "sizes": "36, 37",
     "reference": "38217",
     "imageFile": "38217-bege-bege"
   },
@@ -493,15 +493,6 @@
     "sizes": "35, 36, 37, 38",
     "reference": "38088",
     "imageFile": "38088-marrom-branco"
-  },
-  {
-    "category": "adulto",
-    "title": "Melissa Free Puff Slide + Disney Ad (azul Medio)",
-    "priceOriginal": 249.9,
-    "pricePromo": 99.9,
-    "sizes": "37, 39/40",
-    "reference": "37883",
-    "imageFile": "37883-azul-medio"
   },
   {
     "category": "adulto",
@@ -679,7 +670,7 @@
     "title": "Mini Melissa Zig + Disney Bb (azul Claro)",
     "priceOriginal": 199.9,
     "pricePromo": 79.9,
-    "sizes": "17/18, 19",
+    "sizes": "17/18, 19, 23/24",
     "reference": "37346",
     "imageFile": "37346-azul-claro"
   },
@@ -892,6 +883,15 @@
   },
   {
     "category": "adulto",
+    "title": "Melissa M Lover Thong Platform Ad (bege)",
+    "priceOriginal": 249.9,
+    "pricePromo": 149.9,
+    "sizes": "35",
+    "reference": "37914",
+    "imageFile": "37914-bege"
+  },
+  {
+    "category": "adulto",
     "title": "Melissa M Lover Thong Platform Ad (marrom/rosa)",
     "priceOriginal": 249.9,
     "pricePromo": 149.9,
@@ -922,7 +922,7 @@
     "title": "Melissa Pop Platform Ad (preto)",
     "priceOriginal": 299.9,
     "pricePromo": 179.9,
-    "sizes": "36",
+    "sizes": "35, 36",
     "reference": "38134",
     "imageFile": "38134-preto"
   },
@@ -1057,7 +1057,7 @@
     "title": "Melissa Sun Leblon Ad (preto)",
     "priceOriginal": 199.9,
     "pricePromo": 119.9,
-    "sizes": "37, 38, 39/40",
+    "sizes": "37, 38",
     "reference": "38062",
     "imageFile": "38062-preto"
   },
@@ -1372,7 +1372,7 @@
     "title": "Melissa Mar M Lover Ad (preto/prata)",
     "priceOriginal": 179.9,
     "pricePromo": 71.9,
-    "sizes": "36, 38, 39/40",
+    "sizes": "36, 38",
     "reference": "36111",
     "imageFile": "36111-preto-prata"
   },
@@ -1651,7 +1651,7 @@
     "title": "Mini Melissa Flox Bb (azul Perolado/lilas)",
     "priceOriginal": 149.9,
     "pricePromo": 74.9,
-    "sizes": "17/18, 20/21, 22, 23/24",
+    "sizes": "17/18, 22, 23/24",
     "reference": "31675",
     "imageFile": "31675-azul-perolado-lilas"
   },
@@ -2071,6 +2071,15 @@
   },
   {
     "category": "bebe",
+    "title": "Mini Melissa Possession Glitter Inf (rosa Glitter Prata)",
+    "priceOriginal": 209.9,
+    "pricePromo": 104.9,
+    "sizes": "31",
+    "reference": "35759",
+    "imageFile": "35759-rosa-glitter-prata"
+  },
+  {
+    "category": "bebe",
     "title": "Mini Melissa Possession Uni Bb (rosa/laranja/branco)",
     "priceOriginal": 169.9,
     "pricePromo": 67.9,
@@ -2128,7 +2137,7 @@
     "title": "Mini Melissa Solar + Disney Princess (azul Perolado)",
     "priceOriginal": 199.9,
     "pricePromo": 99.9,
-    "sizes": "29, 31",
+    "sizes": "29",
     "reference": "37917",
     "imageFile": "37917-azul-perolado"
   },
@@ -2230,15 +2239,6 @@
     "sizes": "33/34",
     "reference": "31512",
     "imageFile": "31512-rosa-claro-glitter"
-  },
-  {
-    "category": "adulto",
-    "title": "Melissa Ultragirl Basic Ii Ad (rosa Candy Leitoso)",
-    "priceOriginal": 119.9,
-    "pricePromo": 47.9,
-    "sizes": "37",
-    "reference": "32938",
-    "imageFile": "32938-rosa-candy-leitoso"
   },
   {
     "category": "bebe",
@@ -2398,7 +2398,7 @@
     "title": "Mini Melissa Ultragirl + Hello Kitty (rosa)",
     "priceOriginal": 159.9,
     "pricePromo": 79.9,
-    "sizes": "17/18, 22, 23/24",
+    "sizes": "17/18, 22",
     "reference": "37873",
     "imageFile": "37873-rosa"
   },
