@@ -64,12 +64,12 @@
   },
   {
     "category": "bebe",
-    "title": "Mini Melissa Acqua Bag + Stitch (rosa)",
-    "priceOriginal": 149.9,
-    "pricePromo": 89.9,
+    "title": "Mini Melissa Discover Bag + Paw Patr (rosa/amarelo)",
+    "priceOriginal": 139.9,
+    "pricePromo": 83.9,
     "sizes": "UN",
-    "reference": "34515",
-    "imageFile": "34515-rosa"
+    "reference": "34508",
+    "imageFile": "34508-rosa-amarelo"
   },
   {
     "category": "bebe",
@@ -171,6 +171,33 @@
     "imageFile": "36191-rosa-glitter"
   },
   {
+    "category": "bebe",
+    "title": "Mini Melissa Welly  + Toy Story Bb (marrom/amarelo)",
+    "priceOriginal": 249.9,
+    "pricePromo": 174.9,
+    "sizes": "20/21, 26/27",
+    "reference": "37971",
+    "imageFile": "37971-marrom-amarelo"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Welly  + Toy Story Bb (verde/azul)",
+    "priceOriginal": 249.9,
+    "pricePromo": 174.9,
+    "sizes": "19, 20/21",
+    "reference": "37971",
+    "imageFile": "37971-verde-azul"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Welly  + Toy Story Bb (vermelho/marrom)",
+    "priceOriginal": 249.9,
+    "pricePromo": 174.9,
+    "sizes": "20/21, 28",
+    "reference": "37971",
+    "imageFile": "37971-vermelho-marrom"
+  },
+  {
     "category": "adulto",
     "title": "Melissa Airflow Flatform Ad (marrom)",
     "priceOriginal": 219.9,
@@ -202,7 +229,7 @@
     "title": "Melissa Fever Ad (preto/bronze)",
     "priceOriginal": 149.9,
     "pricePromo": 89.9,
-    "sizes": "33/34, 35, 36, 37, 38",
+    "sizes": "35, 36, 37, 38",
     "reference": "38079",
     "imageFile": "38079-preto-bronze"
   },
@@ -211,7 +238,7 @@
     "title": "Melissa Fever Ad (preto/cobre)",
     "priceOriginal": 149.9,
     "pricePromo": 89.9,
-    "sizes": "33/34, 35, 36, 38",
+    "sizes": "35, 36, 38",
     "reference": "38079",
     "imageFile": "38079-preto-cobre"
   },
@@ -307,6 +334,42 @@
   },
   {
     "category": "adulto",
+    "title": "Melissa Harmonic Jelly + Antonela Br (cinza Transparente)",
+    "priceOriginal": 139.9,
+    "pricePromo": 97.9,
+    "sizes": "33/34, 35, 36, 37, 38, 39/40",
+    "reference": "38263",
+    "imageFile": "38263-cinza-transparente"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa Harmonic Jelly + Antonela Br (rosa Transparente)",
+    "priceOriginal": 139.9,
+    "pricePromo": 97.9,
+    "sizes": "33/34, 37, 38",
+    "reference": "38263",
+    "imageFile": "38263-rosa-transparente"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa Harmonic Jelly + Antonela Br (verde Transparente)",
+    "priceOriginal": 139.9,
+    "pricePromo": 97.9,
+    "sizes": "35, 36, 37",
+    "reference": "38263",
+    "imageFile": "38263-verde-transparente"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa Harmonic Jelly + Antonela Br (fume Transparente)",
+    "priceOriginal": 139.9,
+    "pricePromo": 97.9,
+    "sizes": "33/34, 35, 37, 38, 39/40",
+    "reference": "38263",
+    "imageFile": "38263-fume-transparente"
+  },
+  {
+    "category": "adulto",
     "title": "Melissa Harmonic M Lover Ad (preto)",
     "priceOriginal": 119.9,
     "pricePromo": 59.9,
@@ -328,7 +391,7 @@
     "title": "Melissa M Lover Flip Flop Ad (rosa/rosa)",
     "priceOriginal": 139.9,
     "pricePromo": 83.9,
-    "sizes": "35, 36, 37",
+    "sizes": "36, 37",
     "reference": "38217",
     "imageFile": "38217-rosa-rosa"
   },
@@ -379,19 +442,10 @@
   },
   {
     "category": "adulto",
-    "title": "Melissa Beach Slide Bold Ad (bege)",
-    "priceOriginal": 199.9,
-    "pricePromo": 99.9,
-    "sizes": "37",
-    "reference": "36883",
-    "imageFile": "36883-bege"
-  },
-  {
-    "category": "adulto",
     "title": "Melissa Beach Slide Bold Ad (preto)",
     "priceOriginal": 199.9,
     "pricePromo": 99.9,
-    "sizes": "36, 37",
+    "sizes": "35, 37, 38",
     "reference": "36883",
     "imageFile": "36883-preto"
   },
@@ -400,7 +454,7 @@
     "title": "Melissa Beach Slide Bold Ad (verde)",
     "priceOriginal": 199.9,
     "pricePromo": 99.9,
-    "sizes": "36, 37, 38, 39/40",
+    "sizes": "36, 37, 39/40",
     "reference": "36883",
     "imageFile": "36883-verde"
   },
@@ -445,7 +499,7 @@
     "title": "Melissa Cozy M Lover Deluxe Ad (verde/cristal)",
     "priceOriginal": 399.9,
     "pricePromo": 239.9,
-    "sizes": "35, 36",
+    "sizes": "35",
     "reference": "36259",
     "imageFile": "36259-verde-cristal"
   },
@@ -457,6 +511,24 @@
     "sizes": "37",
     "reference": "37919",
     "imageFile": "37919-bege-azul"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa Essential Cross Slide Ad (rosa)",
+    "priceOriginal": 139.9,
+    "pricePromo": 97.9,
+    "sizes": "35, 36, 37",
+    "reference": "38071",
+    "imageFile": "38071-rosa"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa Essential Cross Slide Ad (preto/tartaruga)",
+    "priceOriginal": 139.9,
+    "pricePromo": 97.9,
+    "sizes": "35, 36",
+    "reference": "38071",
+    "imageFile": "38071-preto-tartaruga"
   },
   {
     "category": "adulto",
@@ -730,10 +802,55 @@
   },
   {
     "category": "adulto",
+    "title": "Melissa M Lover Papete Ad (verde)",
+    "priceOriginal": 189.9,
+    "pricePromo": 132.9,
+    "sizes": "37, 38",
+    "reference": "38015",
+    "imageFile": "38015-verde"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa M Lover Papete Ad (preto)",
+    "priceOriginal": 189.9,
+    "pricePromo": 132.9,
+    "sizes": "33/34, 35, 36, 37, 38",
+    "reference": "38015",
+    "imageFile": "38015-preto"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa M Lover Papete Ad (marrom/bege)",
+    "priceOriginal": 189.9,
+    "pricePromo": 132.9,
+    "sizes": "35, 36, 37, 38",
+    "reference": "38015",
+    "imageFile": "38015-marrom-bege"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa M Lover Papete Ad (bege/rosa)",
+    "priceOriginal": 189.9,
+    "pricePromo": 132.9,
+    "sizes": "38",
+    "reference": "38015",
+    "imageFile": "38015-bege-rosa"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa M Lover Papete Ad (marrom)",
+    "priceOriginal": 189.9,
+    "pricePromo": 132.9,
+    "sizes": "35, 36, 37, 38",
+    "reference": "38015",
+    "imageFile": "38015-marrom"
+  },
+  {
+    "category": "adulto",
     "title": "Melissa City Platform Ad (bege)",
     "priceOriginal": 299.9,
     "pricePromo": 179.9,
-    "sizes": "35, 37",
+    "sizes": "35",
     "reference": "38106",
     "imageFile": "38106-bege"
   },
@@ -811,10 +928,37 @@
   },
   {
     "category": "adulto",
+    "title": "Melissa Free High Bold Ad (preto)",
+    "priceOriginal": 289.9,
+    "pricePromo": 202.9,
+    "sizes": "35, 36, 37, 38",
+    "reference": "38231",
+    "imageFile": "38231-preto"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa Free High Bold Ad (bege)",
+    "priceOriginal": 289.9,
+    "pricePromo": 202.9,
+    "sizes": "35, 36, 37, 38",
+    "reference": "38231",
+    "imageFile": "38231-bege"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa Free High Bold Ad (marrom)",
+    "priceOriginal": 289.9,
+    "pricePromo": 202.9,
+    "sizes": "35, 36, 37",
+    "reference": "38231",
+    "imageFile": "38231-marrom"
+  },
+  {
+    "category": "adulto",
     "title": "Melissa Free Platform Slide + Hello (preto)",
     "priceOriginal": 379.9,
     "pricePromo": 189.9,
-    "sizes": "36, 37, 38",
+    "sizes": "35, 36, 37",
     "reference": "37874",
     "imageFile": "37874-preto"
   },
@@ -991,15 +1135,6 @@
   },
   {
     "category": "adulto",
-    "title": "Melissa Stripes Platform M Lover Ad (preto)",
-    "priceOriginal": 249.9,
-    "pricePromo": 124.9,
-    "sizes": "36",
-    "reference": "37831",
-    "imageFile": "37831-preto"
-  },
-  {
-    "category": "adulto",
     "title": "Melissa Stripes Platform M Lover Ad (rosa)",
     "priceOriginal": 249.9,
     "pricePromo": 124.9,
@@ -1030,7 +1165,7 @@
     "title": "Melissa Sun Capri Platform Ad (bege)",
     "priceOriginal": 189.9,
     "pricePromo": 113.9,
-    "sizes": "35, 36, 37, 38",
+    "sizes": "35, 36, 38",
     "reference": "38132",
     "imageFile": "38132-bege"
   },
@@ -1066,7 +1201,7 @@
     "title": "Melissa Sun Leblon Ad (vermelho)",
     "priceOriginal": 199.9,
     "pricePromo": 119.9,
-    "sizes": "35, 36",
+    "sizes": "36",
     "reference": "38062",
     "imageFile": "38062-vermelho"
   },
@@ -1102,7 +1237,7 @@
     "title": "Melissa Up Platform Ad (marrom)",
     "priceOriginal": 319.9,
     "pricePromo": 191.9,
-    "sizes": "33/34, 36, 37, 39/40",
+    "sizes": "33/34, 36, 39/40",
     "reference": "37065",
     "imageFile": "37065-marrom"
   },
@@ -1111,7 +1246,7 @@
     "title": "Melissa Up Platform Ad (bege Claro)",
     "priceOriginal": 319.9,
     "pricePromo": 191.9,
-    "sizes": "37, 38",
+    "sizes": "37",
     "reference": "37065",
     "imageFile": "37065-bege-claro"
   },
@@ -1138,7 +1273,7 @@
     "title": "Mini Melissa Cozy M Lover Platform I (rosa/rosa Perolado)",
     "priceOriginal": 279.9,
     "pricePromo": 139.9,
-    "sizes": "28, 31, 32, 33",
+    "sizes": "28, 32",
     "reference": "38038",
     "imageFile": "38038-rosa-rosa-perolado"
   },
@@ -1198,6 +1333,33 @@
   },
   {
     "category": "adulto",
+    "title": "Melissa Margot Ad (preto Transparente/preto)",
+    "priceOriginal": 249.9,
+    "pricePromo": 174.9,
+    "sizes": "35, 36, 37, 38",
+    "reference": "38146",
+    "imageFile": "38146-preto-transparente-preto"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa Margot Ad (marrom Transparente/mr)",
+    "priceOriginal": 249.9,
+    "pricePromo": 174.9,
+    "sizes": "35, 36",
+    "reference": "38146",
+    "imageFile": "38146-marrom-transparente-mr"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa Margot Ad (vidro/branco)",
+    "priceOriginal": 249.9,
+    "pricePromo": 174.9,
+    "sizes": "36, 37",
+    "reference": "38146",
+    "imageFile": "38146-vidro-branco"
+  },
+  {
+    "category": "adulto",
     "title": "Melissa Mule Hype Ad (azul Perolado)",
     "priceOriginal": 289.9,
     "pricePromo": 115.9,
@@ -1234,6 +1396,33 @@
   },
   {
     "category": "adulto",
+    "title": "Melissa Aranha 79 Ii Ad (vidro/branco)",
+    "priceOriginal": 199.9,
+    "pricePromo": 99.9,
+    "sizes": "35, 36, 37, 38, 39/40",
+    "reference": "38024",
+    "imageFile": "38024-vidro-branco"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa Aranha 79 Ii Ad (preto Fosco)",
+    "priceOriginal": 199.9,
+    "pricePromo": 99.9,
+    "sizes": "35, 36, 37, 38, 39/40",
+    "reference": "38024",
+    "imageFile": "38024-preto-fosco"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa Aranha 79 Ii Ad (bege Transparente Fosco)",
+    "priceOriginal": 199.9,
+    "pricePromo": 99.9,
+    "sizes": "36, 37",
+    "reference": "38024",
+    "imageFile": "38024-bege-transparente-fosco"
+  },
+  {
+    "category": "adulto",
     "title": "Melissa Cleo Sandal Ad (preto)",
     "priceOriginal": 179.9,
     "pricePromo": 71.9,
@@ -1267,15 +1456,6 @@
     "sizes": "35, 36",
     "reference": "38232",
     "imageFile": "38232-laranja"
-  },
-  {
-    "category": "adulto",
-    "title": "Melissa Flow Sandal Ad (marrom/tartaruga)",
-    "priceOriginal": 149.9,
-    "pricePromo": 89.9,
-    "sizes": "33/34, 36, 37",
-    "reference": "38232",
-    "imageFile": "38232-marrom-tartaruga"
   },
   {
     "category": "adulto",
@@ -1357,6 +1537,15 @@
     "sizes": "35, 36, 38",
     "reference": "38143",
     "imageFile": "38143-preto-bronze"
+  },
+  {
+    "category": "adulto",
+    "title": "Melissa M Lover Papete Ad (marrom/marrom)",
+    "priceOriginal": 189.9,
+    "pricePromo": 132.9,
+    "sizes": "35, 36, 37",
+    "reference": "38015",
+    "imageFile": "38015-marrom-marrom"
   },
   {
     "category": "adulto",
@@ -1468,19 +1657,10 @@
   },
   {
     "category": "adulto",
-    "title": "Melissa Possession Shiny Ad (rosa Glitter)",
-    "priceOriginal": 199.9,
-    "pricePromo": 99.9,
-    "sizes": "38",
-    "reference": "33520",
-    "imageFile": "33520-rosa-glitter"
-  },
-  {
-    "category": "adulto",
     "title": "Melissa Stripes M Lover Ad (preto/amarelo)",
     "priceOriginal": 159.9,
     "pricePromo": 95.9,
-    "sizes": "37, 38",
+    "sizes": "38",
     "reference": "35963",
     "imageFile": "35963-preto-amarelo"
   },
@@ -1549,12 +1729,66 @@
   },
   {
     "category": "bebe",
+    "title": "Mini Melissa Aranha 79 Ii Bb (vidro)",
+    "priceOriginal": 149.9,
+    "pricePromo": 74.9,
+    "sizes": "22, 25, 26/27",
+    "reference": "38036",
+    "imageFile": "38036-vidro"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Aranha 79 Ii Bb (rosa Leitoso)",
+    "priceOriginal": 149.9,
+    "pricePromo": 74.9,
+    "sizes": "19, 20/21, 22, 23/24, 25, 26/27, 28",
+    "reference": "38036",
+    "imageFile": "38036-rosa-leitoso"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Aranha 79 Ii Bb (bege Glitter Bronze)",
+    "priceOriginal": 149.9,
+    "pricePromo": 74.9,
+    "sizes": "17/18, 22",
+    "reference": "38036",
+    "imageFile": "38036-bege-glitter-bronze"
+  },
+  {
+    "category": "bebe",
     "title": "Mini Melissa Aranha 79 Ii Inf (vidro/branco)",
     "priceOriginal": 169.9,
     "pricePromo": 101.9,
-    "sizes": "29, 31, 33",
+    "sizes": "29, 30, 31, 33",
     "reference": "38039",
     "imageFile": "38039-vidro-branco"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Aranha 79 Ii Inf (rosa)",
+    "priceOriginal": 169.9,
+    "pricePromo": 101.9,
+    "sizes": "29",
+    "reference": "38039",
+    "imageFile": "38039-rosa"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Aurora + Alice In Wonde (rosa/rosa)",
+    "priceOriginal": 179.9,
+    "pricePromo": 125.9,
+    "sizes": "19, 20/21, 22, 23/24, 25, 26/27",
+    "reference": "38219",
+    "imageFile": "38219-rosa-rosa"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Aurora + Alice In Wonde (amarelo/bege)",
+    "priceOriginal": 179.9,
+    "pricePromo": 125.9,
+    "sizes": "19, 20/21, 23/24, 25, 26/27",
+    "reference": "38219",
+    "imageFile": "38219-amarelo-bege"
   },
   {
     "category": "bebe",
@@ -1705,7 +1939,7 @@
     "title": "Mini Melissa Hop + Bluey Bb (bege/rosa/amarelo)",
     "priceOriginal": 179.9,
     "pricePromo": 107.9,
-    "sizes": "19, 23/24",
+    "sizes": "23/24",
     "reference": "36176",
     "imageFile": "36176-bege-rosa-amarelo"
   },
@@ -1840,7 +2074,7 @@
     "title": "Mini Melissa Jump Bb (rosa/rosa Glitter)",
     "priceOriginal": 149.9,
     "pricePromo": 74.9,
-    "sizes": "20/21, 22",
+    "sizes": "20/21",
     "reference": "32834",
     "imageFile": "32834-rosa-rosa-glitter"
   },
@@ -1915,6 +2149,33 @@
     "sizes": "19",
     "reference": "37113",
     "imageFile": "37113-branco-cristal"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Mar Sandal Circus Bb (rosa)",
+    "priceOriginal": 149.9,
+    "pricePromo": 104.9,
+    "sizes": "20/21",
+    "reference": "38163",
+    "imageFile": "38163-rosa"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Mar Sandal Circus Bb (preto/branco)",
+    "priceOriginal": 149.9,
+    "pricePromo": 104.9,
+    "sizes": "20/21",
+    "reference": "38163",
+    "imageFile": "38163-preto-branco"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Mar Sandal Circus Bb (bege/vermelho)",
+    "priceOriginal": 149.9,
+    "pricePromo": 104.9,
+    "sizes": "19, 22",
+    "reference": "38163",
+    "imageFile": "38163-bege-vermelho"
   },
   {
     "category": "bebe",
@@ -2101,7 +2362,7 @@
     "title": "Mini Melissa Rainbow Bb (rosa)",
     "priceOriginal": 169.9,
     "pricePromo": 101.9,
-    "sizes": "17/18, 19, 20/21, 25, 26/27",
+    "sizes": "17/18, 19, 20/21, 23/24, 25, 26/27",
     "reference": "38117",
     "imageFile": "38117-rosa"
   },
@@ -2155,7 +2416,7 @@
     "title": "Mini Melissa Solar + Moana Inf (verde/rosa)",
     "priceOriginal": 199.9,
     "pricePromo": 119.9,
-    "sizes": "28, 29, 32",
+    "sizes": "28, 29",
     "reference": "38110",
     "imageFile": "38110-verde-rosa"
   },
@@ -2233,6 +2494,42 @@
   },
   {
     "category": "bebe",
+    "title": "Mini Melissa Hip Ballerina + Baby Al (rosa)",
+    "priceOriginal": 239.9,
+    "pricePromo": 167.9,
+    "sizes": "19, 25, 26/27",
+    "reference": "38126",
+    "imageFile": "38126-rosa"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Hip Ballerina + Baby Al (bege Perolado)",
+    "priceOriginal": 239.9,
+    "pricePromo": 167.9,
+    "sizes": "20/21, 22, 25",
+    "reference": "38126",
+    "imageFile": "38126-bege-perolado"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Hip Ballerina + Baby Al (verde Perolado)",
+    "priceOriginal": 239.9,
+    "pricePromo": 167.9,
+    "sizes": "19, 20/21, 22, 25, 26/27",
+    "reference": "38126",
+    "imageFile": "38126-verde-perolado"
+  },
+  {
+    "category": "bebe",
+    "title": "Mini Melissa Hip Ballerina + Baby Al (lilas)",
+    "priceOriginal": 239.9,
+    "pricePromo": 167.9,
+    "sizes": "19, 20/21",
+    "reference": "38126",
+    "imageFile": "38126-lilas"
+  },
+  {
+    "category": "bebe",
     "title": "Mini Melissa Hip Ballerina + Hello K (preto/vermelho)",
     "priceOriginal": 179.9,
     "pricePromo": 89.9,
@@ -2290,7 +2587,7 @@
     "title": "Mini Melissa Hip Ballerina Daisy Gar (preto/vermelho)",
     "priceOriginal": 139.9,
     "pricePromo": 83.9,
-    "sizes": "20/21, 25",
+    "sizes": "25",
     "reference": "38115",
     "imageFile": "38115-preto-vermelho"
   },
@@ -2389,7 +2686,7 @@
     "title": "Mini Melissa Ultragirl + Hello Kitty (rosa)",
     "priceOriginal": 159.9,
     "pricePromo": 79.9,
-    "sizes": "17/18, 22",
+    "sizes": "17/18",
     "reference": "37873",
     "imageFile": "37873-rosa"
   },
@@ -2578,7 +2875,7 @@
     "title": "Mini Melissa X Beat Inf (azul)",
     "priceOriginal": 329.9,
     "pricePromo": 230.9,
-    "sizes": "28, 33",
+    "sizes": "28",
     "reference": "39512",
     "imageFile": "39512-azul"
   },
